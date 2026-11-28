@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoalVault | Balls</title>
+  <!-- Google Fonts (internet chahiye, warna normal font chalega) -->
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="inner">
+
+  <!-- ===== HEADER: logo + menu + search ===== -->
+  <header class="header">
+    <a class="logo" href="index.html"><b>90</b> GOALVAULT</a>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+
+      <a href="clubs.html">Jerseys</a>
+      <a href="shoes.html">Shoes</a>
+      <a href="accessories.html">Accessories</a>
+      <a href="balls.html" class="active">Balls</a>
+      <a href="players.html">Players</a>
+    </nav>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search products or players..." aria-label="Search">
+      <button id="go" type="button" aria-label="Search">&#128269;</button>
+    </div>
+  </header>
+
+  <section class="page-title">
+    <small>SHOP COLLECTION</small>
+    <h1>Footballs</h1>
+  </section>
+
+  <main class="wrap">
+    <!-- Naya product: ek <div class="card"> copy karo aur image, naam, price badlo -->
+      <h1><u> World Cup Balls</u></h1><br>
+    <div class="grid products">
+      
+      <div class="card">
+        <a href="product/adidas-jabulani.html"><img src="images/balls/wc10.jfif" alt="Match Ball Pro"></a>
+        <div class="info"><h3><a href="product/adidas-jabulani.html">Adidas Jabulani</a></h3><span class="price">Rs 5999</span><p>Size: 5</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/adidas-telstar.html"><img src="images/balls/wc18.jpg" alt="Training Ball"></a>
+        <div class="info"><h3><a href="product/adidas-telstar.html">Adidas Telstar</a></h3><span class="price">Rs 4999</span><p>Size: 5</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/adidas-alrihla.html"><img src="images/balls/wc22.jfif" alt="Futsal Ball"></a>
+        <div class="info"><h3><a href="product/adidas-alrihla.html">Adidas Alrihla</a></h3><span class="price">Rs 4999</span><p>Size: 5</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/adidas-trionda.html"><img src="images/balls/trionda.jfif" alt="Mini Skill Ball"></a>
+        <div class="info"><h3><a href="product/adidas-trionda.html">Adidas Trionda</a></h3><span class="price">Rs 5999</span><p>Size: 5</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+    </div>
+
+<br>
+          <h1><u>Other Competitions </u></h1><br>
+    <div class="grid products">
+      
+      <div class="card">
+        <a href="product/nike-control-copy.html"><img src="images/balls/nike 1.jfif" alt="Match Ball Pro"></a>
+        <div class="info"><h3><a href="product/nike-control-copy.html">Nike Control (copy)</a></h3><span class="price">Rs 2999</span><p>Size: 5</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/nike-total-zero-copy.html"><img src="images/balls/nike 2.jfif" alt="Training Ball"></a>
+        <div class="info"><h3><a href="product/nike-total-zero-copy.html">Nike total zero (copy)</a></h3><span class="price">Rs 3599</span><p>Size: 5</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/2018-cl-final-copy.html"><img src="images/balls/kviy.jfif" alt="Futsal Ball"></a>
+        <div class="info"><h3><a href="product/2018-cl-final-copy.html">2018 CL Final(copy)</a></h3><span class="price">Rs 3999</span><p>Size: 5</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/pl24-25-copy.html"><img src="images/balls/pl.jfif" alt="Mini Skill Ball"></a>
+        <div class="info"><h3><a href="product/pl24-25-copy.html">PL24/25 (copy)</a></h3><span class="price">Rs 3599</span><p>Size: 5</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+    </div>
+    <p id="none">No results found. Try another word.</p>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="logo"><b>90</b> GOALVAULT</div>
+    <p>Built for the love of the game.</p>
+    <p>Demo store. Player stats are approximate.</p>
+  </footer>
+
+  <!-- Sirf yehi JavaScript hai: search bar chalata hai -->
+  <script src="search.js"></script>
+</body>
+</html>

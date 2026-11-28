@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoalVault | Accessories</title>
+  <!-- Google Fonts (internet chahiye, warna normal font chalega) -->
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="inner">
+
+  <!-- ===== HEADER: logo + menu + search ===== -->
+  <header class="header">
+    <a class="logo" href="index.html"><b>90</b> GOALVAULT</a>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+
+      <a href="clubs.html">Jerseys</a>
+      <a href="shoes.html">Shoes</a>
+      <a href="accessories.html" class="active">Accessories</a>
+      <a href="balls.html">Balls</a>
+      <a href="players.html">Players</a>
+    </nav>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search products or players..." aria-label="Search">
+      <button id="go" type="button" aria-label="Search">&#128269;</button>
+    </div>
+  </header>
+
+  <section class="page-title">
+    <small>SHOP COLLECTION</small>
+    <h1>Accessories</h1>
+  </section>
+
+  <main class="wrap">
+    <!-- Naya product: ek <div class="card"> copy karo aur image, naam, price badlo -->
+    <div class="grid products">
+      <div class="card">
+        <a href="product/goalkeeper-gloves.html"><img src="images/accessories/gk gloves.jfif" alt="Goalkeeper Gloves"></a>
+        <div class="info"><h3><a href="product/goalkeeper-gloves.html">Goalkeeper Gloves</a></h3><span class="price">$45</span><p>Performance collection</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/shin-guards.html"><img src="images/accessories/shin.jfif" alt="Shin Guards"></a>
+        <div class="info"><h3><a href="product/shin-guards.html">Shin Guards</a></h3><span class="price">$25</span><p>Performance collection</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/captain-armband.html"><img src="images/accessories/cap.jfif" alt="Captain Armband"></a>
+        <div class="info"><h3><a href="product/captain-armband.html">Captain Armband</a></h3><span class="price">$10</span><p>Performance collection</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/football-socks.html"><img src="images/accessories/socks.jfif" alt="Football Socks"></a>
+        <div class="info"><h3><a href="product/football-socks.html">Football Socks</a></h3><span class="price">$15</span><p>Performance collection</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/sports-bag.html"><img src="images/accessories/bag.jfif" alt="Sports Bag"></a>
+        <div class="info"><h3><a href="product/sports-bag.html">Sports Bag</a></h3><span class="price">$40</span><p>Performance collection</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/water-bottle.html"><img src="images/accessories/bottle.jfif" alt="Water Bottle"></a>
+        <div class="info"><h3><a href="product/water-bottle.html">Water Bottle</a></h3><span class="price">$12</span><p>Performance collection</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+    </div>
+    <p id="none">No results found. Try another word.</p>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="logo"><b>90</b> GOALVAULT</div>
+    <p>Built for the love of the game.</p>
+    <p>Demo store. Player stats are approximate.</p>
+  </footer>
+
+  <!-- Sirf yehi JavaScript hai: search bar chalata hai -->
+  <script src="search.js"></script>
+</body>
+</html>

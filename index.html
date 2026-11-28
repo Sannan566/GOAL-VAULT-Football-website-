@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoalVault | Home</title>
+  <!-- Google Fonts (internet chahiye, warna normal font chalega) -->
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER: logo + menu + search ===== -->
+  <header class="header">
+    <a class="logo" href="index.html"><b>90</b> GOALVAULT</a>
+    <nav class="menu">
+      <a href="index.html" class="active">Home</a>
+
+      <a href="clubs.html">Jerseys</a>
+      <a href="shoes.html">Shoes</a>
+      <a href="accessories.html">Accessories</a>
+      <a href="balls.html">Balls</a>
+      <a href="players.html">Players-Stats</a>
+    </nav>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search products or players..." aria-label="Search">
+      <button id="go" type="button" aria-label="Search">&#128269;</button>
+    </div>
+  </header>
+
+  <!-- ===== Hero section ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <small>THE FOOTBALL CULTURE STORE</small>
+      <h1>WEAR THE <span>GAME.</span></h1>
+      <p>From national team colours to club kits, boots and match-day essentials. Find your football identity at GoalVault.</p>
+      <a class="btn" href="clubs.html">EXPLORE COLLECTION </a>
+    </div>
+  </section>
+
+  <!-- basic about -->
+  <section class="strip">
+    <div><b>30+</b>Player profiles</div>
+    <div><b>50+</b>Products</div>
+    <div><b>100%</b>Football</div>
+  </section>
+
+  <!-- tilesss -->
+  <section class="wrap">
+    <small class="label">SHOP COLLECTION</small>
+    <h2>Find your game</h2>
+    <div class="grid tiles">
+      <a class="tile" href="index.html"><h3>GoalVault</h3><p>Your Choose, We Deliver</p></a>
+      <a class="tile" href="clubs.html"><h3>Jerseys</h3><p>Your team, Your Jersey</p></a>
+      <a class="tile" href="shoes.html"><h3>Football Boots</h3><p>Speed and control</p></a>
+      <a class="tile" href="accessories.html"><h3>Accessories</h3><p>Complete your kit</p></a>
+      <a class="tile" href="balls.html"><h3>Footballs</h3><p>Every touch matters</p></a>
+      <a class="tile" href="players.html"><h3>Player Database</h3><p>Explore 30+ players</p></a>
+    </div>
+  </section>
+
+  <!-- ===== POPPULAR ---- PRODUCTS ===== -->
+  <section class="wrap">
+    <small class="label">FEATURED GEAR</small>
+    <h2>Match day essentials</h2>
+    <div class="grid products">
+      <div class="card">
+        <a href="product/argentina-jersey.html"><img src="images/international/arg home.jfif" alt="Argentina Home Jersey"></a>
+        <div class="info"><h3><a href="product/argentina-jersey.html">Argentina Jersey</a></h3><span class="price">Rs 4999</span><p>Size: Medium</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/real-madrid-jersey.html"><img src="images/clubs/rma.jfif" alt="Real Madrid Home Jersey"></a>
+        <div class="info"><h3><a href="product/real-madrid-jersey.html">Real Madrid Jersey</a></h3><span class="price">Rs 3299</span><p>Size: Medium</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/nike-mercurial-vapor-2.html">
+          <img src="images/shoes/nike mercurial.jfif" alt="Nike Mercurial Vapor"></a>
+        <div class="info"><h3><a href="product/nike-mercurial-vapor.html">Nike Mercurial Vapor</a></h3>
+          <span class="price">Rs 30k</span><p>Size: 36-39</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/adidas-trionda.html">
+          <img src="images/balls/trionda.jfif" alt="Match Ball Pro"></a>
+        <div class="info"><h3><a href="product/adidas-trionda.html">Adidas Trionda</a></h3>
+          <span class="price">Rs 5999</span><p>Size: 5</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== why read this comment ===== -->
+  <section class="wrap">
+    <div class="grid why">
+      <div><h3>Authentic kits👕</h3><br>
+        <p>Jerseys from top nations and clubs.</p></div>
+      <div><h3>Fast delivery🚚</h3><br>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p></div>
+      <div><h3>Easy returns↩️</h3><br>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="logo"><b>90</b> GOALVAULT</div>
+    <p>Built for the love of the game.</p>
+    <p>Demo store. Player stats are approximate.</p>
+  </footer>
+
+  <script src="search.js"></script>
+</body>
+</html>

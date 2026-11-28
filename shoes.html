@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoalVault | Shoes</title>
+  <!-- Google Fonts (internet chahiye, warna normal font chalega) -->
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="inner">
+
+  <!-- ===== HEADER: logo + menu + search ===== -->
+  <header class="header">
+    <a class="logo" href="index.html"><b>90</b> GOALVAULT</a>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+
+      <a href="clubs.html">Jerseys</a>
+      <a href="shoes.html" class="active">Shoes</a>
+      <a href="accessories.html">Accessories</a>
+      <a href="balls.html">Balls</a>
+      <a href="players.html">Players</a>
+    </nav>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search products or players..." aria-label="Search">
+      <button id="go" type="button" aria-label="Search">&#128269;</button>
+    </div>
+  </header>
+
+  <section class="page-title">
+    <small>SHOP COLLECTION</small>
+    <h1>Football Boots</h1>
+  </section>
+
+  <main class="wrap">
+    <!-- Naya product: ek <div class="card"> copy karo aur image, naam, price badlo -->
+    <div class="grid products">
+      <div class="card">
+        <a href="product/nike-mercurial-vapor-2.html"><img src="images/shoes/nike mercurial.jfif" alt="Nike Mercurial Vapor"></a>
+        <div class="info"><h3><a href="product/nike-mercurial-vapor-2.html">Nike Mercurial Vapor</a></h3><span class="price">Rs 30k</span><p>Size: 36-39</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/adidas-predator.html"><img src="images/shoes/adidas pred.jfif" alt="Adidas Predator"></a>
+        <div class="info"><h3><a href="product/adidas-predator.html">Adidas Predator</a></h3><span class="price">Rs 40k</span><p>Size: 36-39</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/puma-future.html"><img src="images/shoes/Puma Future 8 Ultimate.jfif" alt="Puma Future"></a>
+        <div class="info"><h3><a href="product/puma-future.html">Puma Future</a></h3><span class="price">Rs 25k</span><p>Size: 36-39</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/adidas-f50.html"><img src="images/shoes/adidas f50.jfif" alt="Adidas F50"></a>
+        <div class="info"><h3><a href="product/adidas-f50.html">Adidas F50</a></h3><span class="price">Rs 40k</span><p>Size: 36-39</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+
+
+      <!-- 2nd layer -->
+
+
+      <div class="card">
+        <a href="product/nike-phantom.html"><img src="images/shoes/nike phantom.jfif" alt="Nike Phantom"></a>
+        <div class="info"><h3><a href="product/nike-phantom.html">Nike Phantom</a></h3><span class="price">Rs 35k</span><p>Size: 36-39</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/puma-king.html"><img src="images/shoes/Puma King Ultimate.jfif" alt="Puma King"></a>
+        <div class="info"><h3><a href="product/puma-king.html">Puma King</a></h3><span class="price">Rs 20k</span><p>Size: 36-39</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/nike-phantom-luna-2.html"><img src="images/shoes/nike phantom 2.jfif" alt="Nike Phantom"></a>
+        <div class="info"><h3><a href="product/nike-phantom-luna-2.html">Nike Phantom Luna 2</a></h3><span class="price">Rs 35k</span><p>Size: 36-39</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+      <div class="card">
+        <a href="product/adidas-copa-pure-3.html"><img src="images/shoes/Adidas Copa Pure 3.jfif" alt="Puma King"></a>
+        <div class="info"><h3><a href="product/adidas-copa-pure-3.html">Adidas Copa Pure 3</a></h3><span class="price">Rs 20k</span><p>Size: 36-39</p>
+          <button type="button" class="add-btn" onclick="location.href='index.html'">Add to Cart</button></div>
+      </div>
+
+
+    </div>
+    <p id="none">No results found. Try another word.</p>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="logo"><b>90</b> GOALVAULT</div>
+    <p>Built for the love of the game.</p>
+    <p>Demo store. Player stats are approximate.</p>
+  </footer>
+
+  <!-- Sirf yehi JavaScript hai: search bar chalata hai -->
+  <script src="search.js"></script>
+</body>
+</html>

@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoalVault | Players</title>
+  <!-- Google Fonts (internet chahiye, warna normal font chalega) -->
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="inner">
+
+  <!-- ===== HEADER: logo + menu + search ===== -->
+  <header class="header">
+    <a class="logo" href="index.html"><b>90</b> GOALVAULT</a>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+
+      <a href="clubs.html">Jerseys</a>
+      <a href="shoes.html">Shoes</a>
+      <a href="accessories.html">Accessories</a>
+      <a href="balls.html">Balls</a>
+      <a href="players.html" class="active">Players</a>
+    </nav>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search products or players..." aria-label="Search">
+      <button id="go" type="button" aria-label="Search">&#128269;</button>
+    </div>
+  </header>
+
+  <section class="page-title">
+    <small>PLAYER DATABASE</small>
+    <h1>Top 50 Players</h1>
+    <p>Career totals (club + country), approximate, up to the 2025-26 season.</p>
+  </section>
+
+  <main class="wrap">
+    <!-- Naya player: ek <div class="card player"> copy karo aur text badlo -->
+    <div class="grid players">
+      <div class="card player">
+        <img src="images/players/ronaldo.jpg" alt="Cristiano Ronaldo">
+        <div class="info">
+          <small>Portugal . Forward</small>
+          <h3>Cristiano Ronaldo 🐐</h3>
+          <p class="club">Al Nassr</p>
+          <div class="stats">
+            <div><b>985</b>Goals</div><div><b>291</b>Assists</div><div><b>1,345</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 5 UCL, 7 league titles, 5 Club WC</p>
+          <p><strong>Individual:</strong> 5 Ballon d'Or, 6 Golden Shoes</p>
+          <p><strong>International:</strong> Euro 2016, 2x Nations League Winner</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/messi.jpg" alt="Lionel Messi">
+        <div class="info">
+          <small>Argentina . Forward</small>
+          <h3>Lionel Messi 🐐</h3>
+          <p class="club">Inter Miami</p>
+          <div class="stats">
+            <div><b>937</b>Goals</div><div><b>428</b>Assists</div><div><b>1,130+</b>Appereances</div>
+          </div>
+          <p><strong>Team trophies:</strong> 4 UCL, 10 La Liga, 3 Club WC, MLS Cup 2025</p>
+          <p><strong>Individual:</strong> 8 Ballon d'Or, 6 Golden Shoes</p>
+          <p><strong>International:</strong> World Cup 2022, 2 Copa América, Finalissima</p>
+        </div>
+      </div>
+
+
+
+      <div class="card player">
+        <img src="images/players/ney ney.jpg" alt="Neymar Jr">
+        <div class="info">
+          <small>Brazil . Forward</small>
+          <h3>Neymar Jr</h3>
+          <p class="club">Santos</p>
+          <div class="stats">
+            <div><b>523</b>Goals</div><div><b>280</b>Assists</div><div><b>800</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2015, 5 Ligue 1, 2 La Liga</p>
+          <p><strong>Individual:</strong> FIFA Puskás 2011, Copa Libertadores 2011</p>
+          <p><strong>International:</strong> Olympic Gold 2016</p>
+        </div>
+      </div>
+
+      <div class="card player">
+        <img src="images/players/dmbappe.jfif" alt="Kylian Mbappé">
+        <div class="info">
+          <small>France . Forward</small>
+          <h3>Dictator Kylian Mbappé</h3>
+          <p class="club">Real Madrid</p>
+          <div class="stats">
+            <div><b>427</b>Goals</div><div><b>137</b>Assists</div><div><b>541</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 7 Ligue 1, Intercontinental Cup</p>
+          <p><strong>Individual:</strong> Golden Shoe 2025, WC Golden Boot 2022</p>
+          <p><strong>International:</strong> World Cup 2018, Nations League 2021</p>
+        </div>
+      </div>
+
+      <div class="card player">
+        <img src="images/players/haaland.jfif" alt="Erling Haaland">
+        <div class="info">
+          <small>Norway &middot; Forward</small>
+          <h3>Erling Haaland</h3>
+          <p class="club">Man City</p>
+          <div class="stats">
+            <div><b>371</b>Goals</div><div><b>65</b>Assists</div><div><b>438</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> Treble 2023, 4 PL, 1 Bundesliga cup</p>
+          <p><strong>Individual:</strong> PL Golden Boot x3, UCL top scorer</p>
+          <p><strong>International:</strong> None yet</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/salah.jfif" alt="Mohamed Salah">
+        <div class="info">
+          <small>Egypt &middot; Forward</small>
+          <h3>Mohamed Salah</h3>
+          <p class="club">Trabzonspor</p>
+          <div class="stats">
+            <div><b>420</b>Goals</div><div><b>150</b>Assists</div><div><b>750</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2019, 2 PL, Club WC</p>
+          <p><strong>Individual:</strong> PL Golden Boot ×4, PFA Player ×2</p>
+          <p><strong>International:</strong> AFCON runner-up 2017, 2021</p>
+        </div>
+      </div>
+
+
+      
+      <div class="card player">
+        <img src="images/players/lewa.jpg" alt="Robert Lewandowski">
+        <div class="info">
+          <small>Poland &middot; Forward</small>
+          <h3>Robert Lewandowski</h3>
+          <p class="club">Chicago Fire</p>
+          <div class="stats">
+            <div><b>710</b>Goals</div><div><b>140</b>Assists</div><div><b>~1,000</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2020, 10 Bundesliga, 2 La Liga</p>
+          <p><strong>Individual:</strong> Golden Shoe ×2, FIFA Best 2020, 2021</p>
+          <p><strong>International:</strong> None</p>
+        </div>
+      </div>
+      
+
+
+      <div class="card player">
+        <img src="images/players/vini.jpg" alt="Vinícius Jr">
+        <div class="info">
+          <small>Brazil &middot; Forward</small>
+          <h3>Vinícius Jr</h3>
+          <p class="club">Real Madrid</p>
+          <div class="stats">
+            <div><b>160</b>Goals</div><div><b>120</b>Assists</div><div><b>420</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 2 UCL, 3 La Liga, Intercontinental Cup</p>
+          <p><strong>Individual:</strong> UCL Player of Season 2024, FIFA Best 2024</p>
+          <p><strong>International:</strong> None yet</p>
+        </div>
+      </div>
+
+
+
+      <div class="card player">
+        <img src="images/players/jude.jpg" alt="Jude Bellingham">
+        <div class="info">
+          <small>England &middot; Midfielder</small>
+          <h3>Jude Bellingham</h3>
+          <p class="club">Real Madrid</p>
+          <div class="stats">
+            <div><b>90</b>Goals</div><div><b>70</b>Assists</div><div><b>380</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2024, 2 La Liga</p>
+          <p><strong>Individual:</strong> Golden Boy 2023, La Liga Player 2024</p>
+          <p><strong>International:</strong> Euro runner-up 2024</p>
+        </div>
+      </div>
+
+
+
+      
+
+      <div class="card player">
+        <img src="images/players/wall.jpg" alt="Thibaut Courtois">
+        <div class="info">
+          <small>Belgium . Goalkeeper</small>
+          <h3>Thibaut Courtois</h3>
+          <p class="club">Real Madrid</p>
+          <div class="stats">
+            <div><b>3</b>Assists</div><div><b>710</b>Apps</div><div><b>201+</b>Clean sheets</div>
+          </div>
+          <p><strong>Team trophies:</strong> 2x UCL, 3x La Liga, 3x EPL</p>
+          <p><strong>Individual:</strong> Yashin Trophy 2022</p>
+          <p><strong>International:</strong> Bronze WC 2018</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/kdb.jpg" alt="Kevin De Bruyne">
+        <div class="info">
+          <small>Belgium . Midfielder</small>
+          <h3>Kevin De Bruyne</h3>
+          <p class="club">Napoli</p>
+          <div class="stats">
+            <div><b>130</b>Goals</div><div><b>230+</b>Assists</div><div><b>750+</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2023, 6 PL, 2 FA Cup</p>
+          <p><strong>Individual:</strong> PFA Player ×2, PL Playmaker ×3</p>
+          <p><strong>International:</strong> Bronze medal WC 2018</p>
+        </div>
+      </div>
+
+      
+
+
+      <div class="card player">
+        <img src="images/players/luka.jpg" alt="Luka Modrić">
+        <div class="info">
+          <small>Croatia . Midfielder</small>
+          <h3>Luka Modrić</h3>
+          <p class="club">AC Milan</p>
+          <div class="stats">
+            <div><b>103</b>Goals</div><div><b>150+</b>Assists</div><div><b>1042</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 6 UCL, 4 La Liga, 5 Club WC</p>
+          <p><strong>Individual:</strong> Ballon d'Or 2018, 2 UEFA Best</p>
+          <p><strong>International:</strong> WC runner-up 2018, bronze 2022</p>
+        </div>
+      </div>
+
+      <div class="card player">
+        <img src="images/players/kane.jfif" alt="Harry Kane">
+        <div class="info">
+          <small>England &middot; Forward</small>
+          <h3>Harry Kane</h3>
+          <p class="club">Bayern Munich</p>
+          <div class="stats">
+            <div><b>540+</b>Goals</div><div><b>80+</b>Assists</div><div><b>730</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> Bundesliga 2025</p>
+          <p><strong>Individual:</strong> Golden Shoe ×3, PL Golden Boot ×3</p>
+          <p><strong>International:</strong> Euro runner-up 2024</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/rodri.jfif" alt="Rodri">
+        <div class="info">
+          <small>Spain . Midfielder</small>
+          <h3>Rodri</h3>
+          <p class="club">Barcelona</p>
+          <div class="stats">
+            <div><b>70</b>Goals</div><div><b>59</b>Assists</div><div><b>550+</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2023, 4 PL, Euro 2024</p>
+          <p><strong>Individual:</strong> Ballon d'Or 2024, UEFA Best 2024</p>
+          <p><strong>International:</strong> Euro 2024, Nations League 2023</p>
+        </div>
+      </div>
+
+
+
+      <div class="card player">
+        <img src="images/players/yamal.jpg" alt="Lamine Yamal">
+        <div class="info">
+          <small>Spain . Forward</small>
+          <h3>Lamine Yamal</h3>
+          <p class="club">Barcelona</p>
+          <div class="stats">
+            <div><b>59</b>Goals</div><div><b>68</b>Assists</div><div><b>170</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 2 La Liga, Copa del Rey</p>
+          <p><strong>Individual:</strong> Golden Boy 2024, Kopa Trophy 2024, 2025</p>
+          <p><strong>International:</strong> Euro 2024</p>
+        </div>
+      </div>
+
+
+
+      
+      <div class="card player">
+        <img src="images/players/lautauro.jpg" alt="Lautaro Martínez">
+        <div class="info">
+          <small>Argentina . Forward</small>
+          <h3>Lautaro Martínez</h3>
+          <p class="club">Inter Milan</p>
+          <div class="stats">
+            <div><b>231</b>Goals</div><div><b>52</b>Assists</div><div><b>491</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 3x Serie A, 2x Coppa Italia</p>
+          <p><strong>Individual:</strong> Serie A Player 2024, Capocannoniere</p>
+          <p><strong>International:</strong> World Cup 2022, 2x Copa América</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/griez.jpg" alt="Antoine Griezmann">
+        <div class="info">
+          <small>France . Forward</small>
+          <h3>Antoine Griezmann</h3>
+          <p class="club">Orlando City</p>
+          <div class="stats">
+            <div><b>356</b>Goals</div><div><b>145</b>Assists</div><div><b>960</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> Europa League 2018, La Liga 2021</p>
+          <p><strong>Individual:</strong> La Liga Player 2016, WC Silver Ball</p>
+          <p><strong>International:</strong> World Cup 2018, Nations League 2021</p>
+        </div>
+      </div>
+
+
+
+      <div class="card player">
+        <img src="images/players/son.jfif" alt="Son Heung-min">
+        <div class="info">
+          <small>South Korea . Forward</small>
+          <h3>Son Heung-min</h3>
+          <p class="club">LAFC</p>
+          <div class="stats">
+            <div><b>~272</b>Goals</div><div><b>112+</b>Assists</div><div><b>682+</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> Europa League 2025, League Cup 2008</p>
+          <p><strong>Individual:</strong> PL Golden Boot 2022, Puskás 2020</p>
+          <p><strong>International:</strong> Asian Games Gold 2018</p>
+        </div>
+      </div>
+
+
+
+
+      <div class="card player">
+        <img src="images/players/benzii.jfif" alt="Karim Benzema">
+        <div class="info">
+          <small>France . Forward</small>
+          <h3>Karim Benzema</h3>
+          <p class="club">No Club</p>
+          <div class="stats">
+            <div><b>~500</b>Goals</div><div><b>~190</b>Assists</div><div><b>~930</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 5 UCL, 4 La Liga, 5 Club WC</p>
+          <p><strong>Individual:</strong> Ballon d'Or 2022</p>
+          <p><strong>International:</strong> Nations League 2021</p>
+        </div>
+      </div>
+
+
+
+       <div class="card player">
+        <img src="images/players/pedri.jpg" alt="Pedri">
+        <div class="info">
+          <small>Spain . Midfielder</small>
+          <h3>Pedri</h3>
+          <p class="club">Barcelona</p>
+          <div class="stats">
+            <div><b>30</b>Goals</div><div><b>~35</b>Assists</div><div><b>250+</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 2 La Liga, Copa del Rey</p>
+          <p><strong>Individual:</strong> Golden Boy 2021, Kopa 2021</p>
+          <p><strong>International:</strong> Euro 2024, Nations League 2023</p>
+        </div>
+      </div>
+
+
+
+
+      <div class="card player">
+        <img src="images/players/rapha.jfif" alt="Raphinha">
+        <div class="info">
+          <small>Brazil . Forward</small>
+          <h3>Raphinha</h3>
+          <p class="club">Barcelona</p>
+          <div class="stats">
+            <div><b>~154</b>Goals</div><div><b>~90</b>Assists</div><div><b>~500</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 2x La Liga, Copa del Rey</p>
+          <p><strong>Individual:</strong> UCL top assists 2025</p>
+          <p><strong>International:</strong> None yet</p>
+        </div>
+      </div>
+      
+      
+
+      <div class="card player">
+        <img src="images/players/foden.jpg" alt="Phil Foden">
+        <div class="info">
+          <small>England . Midfielder</small>
+          <h3>Phil Foden</h3>
+          <p class="club">Man City</p>
+          <div class="stats">
+            <div><b>~127</b>Goals</div><div><b>~85</b>Assists</div><div><b>~430</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2023, 6x PL Winner </p>
+          <p><strong>Individual:</strong> PFA Player of Year 2024</p>
+          <p><strong>International:</strong> Euro runner-up 2024</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/musiala.jpg" alt="Jamal Musiala">
+        <div class="info">
+          <small>Germany . Midfielder</small>
+          <h3>Jamal Musiala</h3>
+          <p class="club">Bayern Munich</p>
+          <div class="stats">
+            <div><b>~80</b>Goals</div><div><b>~47</b>Assists</div><div><b>265</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 3X Bundesliga Winner, Club WC runner-up</p>
+          <p><strong>Individual:</strong> Golden Boy nominee, Bundesliga rising star</p>
+          <p><strong>International:</strong> Euro quarterfinal 2024</p>
+        </div>
+      </div>
+
+
+      
+
+
+     
+
+
+      <div class="card player">
+        <img src="images/players/allison.jpg" alt="Alisson Becker">
+        <div class="info">
+          <small>Brazil &middot; Goalkeeper</small>
+          <h3>Alisson Becker</h3>
+          <p class="club">Liverpool</p>
+          <div class="stats">
+            <div><b>1</b>Goals</div><div><b>3</b>Assists</div><div><b>~494</b>Apps</div><div><b>~124</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2019, 2 PL</p>
+          <p><strong>Individual:</strong> Yashin Trophy 2019</p>
+          <p><strong>International:</strong> Copa América 2019</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/vvd.jpg" alt="Virgil van Dijk">
+        <div class="info">
+          <small>Netherlands . Defender</small>
+          <h3>Virgil van Dijk</h3>
+          <p class="club">Liverpool</p>
+          <div class="stats">
+            <div><b>~52</b>Goals</div><div><b>~20</b>Assists</div><div><b>~600</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2019, 2x PL</p>
+          <p><strong>Individual:</strong> PFA Player 2019, UEFA Best 2019</p>
+          <p><strong>International:</strong> Nations League runner-up</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/ramos.jpg" alt="Sergio Ramos">
+        <div class="info">
+          <small>Spain . Defender</small>
+          <h3>Sergio Ramos</h3>
+          <p class="club">Retired</p>
+          <div class="stats">
+            <div><b>148</b>Goals</div><div><b>50</b>Assists</div><div><b>910</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 4x UCL, 5x La Liga</p>
+          <p><strong>Individual:</strong> FIFA FIFPro XI ×11</p>
+          <p><strong>International:</strong> World Cup 2010, 2x Euros</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/neuer.jpg" alt="Manuel Neuer">
+        <div class="info">
+          <small>Germany &middot; Goalkeeper</small>
+          <h3>Manuel Neuer</h3>
+          <p class="club">Bayern Munich</p>
+          <div class="stats">
+            <div><b>5</b>Assists</div><div><b>~810</b>Apps</div><div><b>400</b>Clean Sheets</div>
+          </div>
+          <p><strong>Team trophies:</strong> 2x UCL, 12x Bundesliga</p>
+          <p><strong>Individual:</strong> Yashin 2014, IFFHS GK ×5</p>
+          <p><strong>International:</strong> World Cup 2014</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/dybala.jpg" alt="Paulo Dybala">
+        <div class="info">
+          <small>Argentina . Forward</small>
+          <h3>Paulo Dybala</h3>
+          <p class="club">Roma</p>
+          <div class="stats">
+            <div><b>190</b>Goals</div><div><b>85</b>Assists</div><div><b>551</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 5x Serie A, Europa League 2025</p>
+          <p><strong>Individual:</strong> Serie A MVP 2020</p>
+          <p><strong>International:</strong> World Cup 2022</p>
+        </div>
+      </div>
+
+      
+      <div class="card player">
+        <img src="images/players/valverde.jpg" alt="Federico Valverde">
+        <div class="info">
+          <small>Uruguay . Midfielder</small>
+          <h3>Federico Valverde</h3>
+          <p class="club">Real Madrid</p>
+          <div class="stats">
+            <div><b>50</b>Goals</div><div><b>55</b>Assists</div><div><b>467</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 2x UCL, 3x La Liga</p>
+          <p><strong>Individual:</strong> None yet</p>
+          <p><strong>International:</strong> None yet</p>
+        </div>
+      </div>
+
+
+      
+      <div class="card player">
+        <img src="images/players/kvara.jpg" alt="Khvicha Kvaratskhelia">
+        <div class="info">
+          <small>Georgia . Forward</small>
+          <h3>Khvicha Kvaratskhelia</h3>
+          <p class="club">PSG</p>
+          <div class="stats">
+            <div><b>~85</b>Goals</div><div><b>~55</b>Assists</div><div><b>~260</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> Serie A 2023, Ligue 1, UCLx2 </p>
+          <p><strong>Individual:</strong> Serie A MVP 2023</p>
+          <p><strong>International:</strong> Euro 2024 R16</p>
+        </div>
+      </div>
+
+
+      
+      
+
+      <div class="card player">
+        <img src="images/players/kimmich.jpg" alt="Joshua Kimmich">
+        <div class="info">
+          <small>Germany . Midfielder</small>
+          <h3>Joshua Kimmich</h3>
+          <p class="club">Bayern Munich</p>
+          <div class="stats">
+            <div><b>~60</b>Goals</div><div><b>~146</b>Assists</div><div><b>~650</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2020, 10x Bundesliga</p>
+          <p><strong>Individual:</strong> UEFA Team of Year</p>
+          <p><strong>International:</strong> Euro quarterfinal 2024</p>
+        </div>
+      </div>
+
+      <div class="card player">
+        <img src="images/players/dembele.jpg" alt="Ousmane Dembélé">
+        <div class="info">
+          <small>France . Forward</small>
+          <h3>Ousmane Dembélé</h3>
+          <p class="club">PSG</p>
+          <div class="stats">
+            <div><b>~130</b>Goals</div><div><b>~110</b>Assists</div><div><b>~480</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCLx 2 , 3x La Liga, Ligue 1</p>
+          <p><strong>Individual:</strong> Ballon d'Or 2025</p>
+          <p><strong>International:</strong> World Cup 2018</p>
+        </div>
+      </div>
+
+      <div class="card player">
+        <img src="images/players/hakimi.jpg" alt="Achraf Hakimi">
+        <div class="info">
+          <small>Morocco &middot; Defender</small>
+          <h3>Achraf Hakimi</h3>
+          <p class="club">PSG</p>
+          <div class="stats">
+            <div><b>75</b>Goals</div><div><b>98</b>Assists</div><div><b>~550</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2025, 3 Ligue 1</p>
+          <p><strong>Individual:</strong> African Player 2025</p>
+          <p><strong>International:</strong> Semifinal WC 2022</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/trent.jpg" alt="Trent Alexander-Arnold">
+        <div class="info">
+          <small>England . Defender</small>
+          <h3>Trent Alexander-Arnold</h3>
+          <p class="club">Real Madrid</p>
+          <div class="stats">
+            <div><b>~29</b>Goals</div><div><b>~106</b>Assists</div><div><b>~430</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2019, PL 2020</p>
+          <p><strong>Individual:</strong> PFA Team of Year ×5</p>
+          <p><strong>International:</strong> Euro runner-up 2024</p>
+        </div>
+      </div>
+     
+      <div class="card player">
+        <img src="images/players/dimaria.jpg" alt="Ángel Di María">
+        <div class="info">
+          <small>Argentina . Forward</small>
+          <h3>Ángel Di María</h3>
+          <p class="club">Rosario Central</p>
+          <div class="stats">
+            <div><b>~220</b>Goals</div><div><b>~296</b>Assists</div><div><b>~900</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> 3x UCL, 7x Ligue 1</p>
+          <p><strong>Individual:</strong> Copa América Final MVP</p>
+          <p><strong>International:</strong> World Cup 2022, Olympic Gold 2008</p>
+        </div>
+      </div>
+
+
+      <div class="card player">
+        <img src="images/players/suarez.jpg" alt="Luis Suárez">
+        <div class="info">
+          <small>Uruguay . Forward</small>
+          <h3>Luis Suárez</h3>
+          <p class="club">Inter Miami</p>
+          <div class="stats">
+            <div><b>~570</b>Goals</div><div><b>~230</b>Assists</div><div><b>~1,000</b>Apps</div>
+          </div>
+          <p><strong>Team trophies:</strong> UCL 2015, 4x La Liga</p>
+          <p><strong>Individual:</strong> Golden Shoe ×2</p>
+          <p><strong>International:</strong> Copa América 2011</p>
+        </div>
+      </div>
+      
+    </div>
+    <!-- <p id="none">No results found. Try another name.</p> -->
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="logo"><b>90</b> GOALVAULT</div>
+    <p>Built for the love of the game.</p>
+    <p>Demo store. Player stats are approximate.</p>
+  </footer>
+
+  <!-- Sirf yehi JavaScript hai: search bar chalata hai -->
+  <script src="search.js"></script>
+</body>
+</html>
